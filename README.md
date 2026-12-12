@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Shaoyue 👋</h1>
+<h1 align="center">Hi, I'm Shaoyue Wang 👋</h1>
 
 <p align="center"><b>English</b> | <a href="README.zh-CN.md">简体中文</a></p>
 
