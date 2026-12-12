@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/Based%20in-UK%20🇬🇧-0984E3?style=flat-square" />
 </p>
 
-<p align="center"><i>Decoding brains, building models, driving robots</i></p>
+<p align="center"><i>From brain signals to brain models, with a few robots along the way 🧠🤖</i></p>
 
 ---
 
@@ -23,7 +23,7 @@
 - 🔭 **Currently exploring:** a brain foundation model that learns from **structural MRI, functional MRI and non-imaging phenotypes together**. The plan is to build on existing pretrained brain models instead of starting from scratch, and to test it on large population-scale cohorts. Work in progress in **BrainFM** (private for now, open source planned).
 - 📄 **Published on:** speech BCIs (first-author review on ECoG decoding), hip exoskeleton control (co-corresponding author) and surgical robot navigation.
 - 🤖 **Before the PhD:** I set up ROS mobile robots end to end (SLAM, navigation, mobile pick-and-place, CAN bus reverse-engineering). I also build LLM-powered tools, such as an automated **AI Paper Bot** 📰.
-- 🌱 **Learning:** neuroimaging pipelines (MRI / fMRI), self-supervised learning for neural data, ROS 2, and how to survive the UK wind with proper Gore-Tex 🌧️.
+- 🌱 **Learning:** neuroimaging pipelines (MRI / fMRI), self-supervised learning for neural data, and ROS 2.
 - 💬 **Ask me about:** EEG data analysis, brain foundation models, Python automation, or balancing hardcore research with Pilates 🧘‍♀️.
 
 ### 🎯 Research Interests
