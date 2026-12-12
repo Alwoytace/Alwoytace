@@ -69,9 +69,9 @@
 |---|---|
 | 🔒 **BrainFM** <br/><sub>🚧 In progress · open source planned</sub> | A multimodal brain foundation model that learns from **structural MRI, functional MRI and phenotypes in one model**. It builds on pretrained brain encoders, aligns their tokens in a shared brain space, and learns across modalities through masked pretraining. It comes with a confound-controlled benchmark against strong baselines. Code will be released once the work is published. |
 | [**paper-agent**](https://github.com/Alwoytace/paper-agent) <br/><sub>🆕 Open source</sub> | A cyber PhD supervisor 🎓: fetches new arXiv papers daily, has an LLM critique each one against **your own research context** (one-liner, pros & cons, relevance plus a suggested experiment), and pushes the digest to WeChat. Any OpenAI-compatible LLM; runs on GitHub Actions |
-| [**llm-chat-aggregator**](https://github.com/Alwoytace/llm-chat-aggregator) | One Gradio chat interface for multiple LLMs (ERNIE, Spark, Qwen), with voice input, multi-turn dialogue and streaming output |
+| [**llm-chat-aggregator**](https://github.com/Alwoytace/llm-chat-aggregator) | One Gradio chat interface for multiple LLMs (ERNIE, Spark, Qwen), with voice input, multi-turn dialogue and adjustable parameters |
 | [**sam2-matting-app**](https://github.com/Alwoytace/sam2-matting-app) | Interactive image matting built on Meta's SAM2 |
-| [**license-plate-recognition**](https://github.com/Alwoytace/license-plate-recognition) | HyperLPR3 + Gradio, for both images and a live camera |
+| [**license-plate-recognition**](https://github.com/Alwoytace/license-plate-recognition) | HyperLPR3 + Gradio: boxes each plate and reads its number from a photo or webcam snapshot |
 | [**audio-classification**](https://github.com/Alwoytace/audio-classification) | Speech classification with SVM & random forests (>80% accuracy) |
 | [**baidu-hot-search-crawler**](https://github.com/Alwoytace/baidu-hot-search-crawler) | A lightweight crawler for Baidu trending searches |
 

@@ -69,9 +69,9 @@
 |---|---|
 | 🔒 **BrainFM** <br/><sub>🚧 进行中 · 计划开源</sub> | 一个**在同一模型中同时学习结构 MRI、功能 MRI 和表型**的多模态脑基础模型。它基于预训练的脑编码器，把各模态的 token 对齐到共享的脑空间，再通过掩码预训练实现跨模态学习，并配有一套控制混杂因素、与强基线对比的评测基准。论文发表后公开代码。 |
 | [**paper-agent**](https://github.com/Alwoytace/paper-agent) <br/><sub>🆕 已开源</sub> | 赛博博士导师 🎓：每天抓取 arXiv 新论文，让大模型结合**你自己的研究背景**逐篇点评（核心一句话、优缺点、相关性及实验建议），并把日报推送到微信。支持任意 OpenAI 兼容的大模型，可在 GitHub Actions 上运行 |
-| [**llm-chat-aggregator**](https://github.com/Alwoytace/llm-chat-aggregator) | 一个 Gradio 界面接入多个大模型（文心一言、讯飞星火、通义千问），支持语音输入、多轮对话和流式输出 |
+| [**llm-chat-aggregator**](https://github.com/Alwoytace/llm-chat-aggregator) | 一个 Gradio 界面接入多个大模型（文心一言、讯飞星火、通义千问），支持语音输入、多轮对话和参数调节 |
 | [**sam2-matting-app**](https://github.com/Alwoytace/sam2-matting-app) | 基于 Meta SAM2 的交互式图像抠图 |
-| [**license-plate-recognition**](https://github.com/Alwoytace/license-plate-recognition) | HyperLPR3 + Gradio 车牌识别，支持图片和实时摄像头 |
+| [**license-plate-recognition**](https://github.com/Alwoytace/license-plate-recognition) | HyperLPR3 + Gradio 车牌识别：上传照片或摄像头拍照，框出车牌并识别号码 |
 | [**audio-classification**](https://github.com/Alwoytace/audio-classification) | 基于 SVM 和随机森林的语音分类（准确率 >80%） |
 | [**baidu-hot-search-crawler**](https://github.com/Alwoytace/baidu-hot-search-crawler) | 轻量级百度热搜爬虫 |
 
