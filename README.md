@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/Based%20in-UK%20🇬🇧-0984E3?style=flat-square" />
 </p>
 
-<p align="center"><i>Decoding brains, driving robots, and occasionally fighting the British weather ☔</i></p>
+<p align="center"><i>Decoding brains, building models, driving robots</i></p>
 
 ---
 
