@@ -24,7 +24,7 @@
 - 📄 **Published on:** speech BCIs (first-author review on ECoG decoding), hip exoskeleton control (co-corresponding author) and surgical robot navigation.
 - 🤖 **Before the PhD:** I set up ROS mobile robots end to end (SLAM, navigation, mobile pick-and-place, CAN bus reverse-engineering). I also build LLM-powered tools, such as an automated **AI Paper Bot** 📰.
 - 🌱 **Learning:** neuroimaging pipelines (MRI / fMRI), self-supervised learning for neural data, and ROS 2.
-- 💬 **Ask me about:** EEG data analysis, brain foundation models, Python automation, or balancing hardcore research with Pilates 🧘‍♀️.
+- 💬 **Ask me about:** EEG / ECoG data analysis, brain foundation models, BCI and healthcare robotics, or Python automation.
 
 ### 🎯 Research Interests
 
