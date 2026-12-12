@@ -1,4 +1,4 @@
-<h1 align="center">你好，我是韶玥 👋</h1>
+<h1 align="center">你好，我是王韶玥 👋</h1>
 
 <p align="center"><a href="README.md">English</a> | <b>简体中文</b></p>
 
